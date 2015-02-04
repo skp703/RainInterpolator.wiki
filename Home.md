@@ -1,4 +1,9 @@
 # Welcome to the Rain Interpolator wiki!
+<img src="https://zenodo.org/badge/doi/10.5281/zenodo.14832.svg" alt="10.5281/zenodo.14832"></a>
+Please cite as: 
+`Saurav Kumar. (2015). RainInterpolator: First Release. Zenodo. 10.5281/zenodo.14832`
+
+
 Finds daily rainfall for a watershed (any polygon basically) based on daily data available from several rain stations around the polygon. IDW is the interpolation method. It allows for changing IDW power so, thiessen method may be approximated by using a high IDW power (power=50). 
 
 ## Sample data and executable is at <https://github.com/skp703/RainInterpolator/tree/master/Data> 
