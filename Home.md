@@ -1,5 +1,5 @@
 # Welcome to the Rain Interpolator wiki!
-
+Finds daily rainfall for a watershed (any polygon basically) based on daily data available from several rain stations around the polygon. IDW is the interpolation method. It allows for changing IDW power so, thiessen method may be approximated by using a high IDW power (power=50). 
 
 ## How to Video (~10 min): <http://youtu.be/usw44r0_V80>
 
